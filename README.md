@@ -27,7 +27,7 @@ docker run --rm  klaspihl/unlocode:latest --city yngsjö --country se
 ```json
 {
   "Location": "YNG",
-  "LocatioName": "Yngsjö",
+  "LocationName": "Yngsjö",
   "Country": "SE",
   "CountryName": "Sweden",
   "Coordinates": "55.88333,14.21667",
@@ -45,7 +45,7 @@ VERBOSE: Find location on location name
 VERBOSE: Added exception gives multiple locations, return location in exception
 
 Location    : HBG
-LocatioName : Helsingborg
+LocationName : Helsingborg
 Country     : SE
 CountryName : Sweden
 Coordinates : 
@@ -56,7 +56,7 @@ Coordinates :
 VERBOSE: Find location on location name
 
 Location    : YST
-LocatioName : Ystad
+LocationName : Ystad
 Country     : SE
 CountryName : Sweden
 Coordinates : +55.42 ,+13.82
@@ -84,7 +84,7 @@ docker run --rm --env location=yng --env country=se  klaspihl/unlocode
 docker run --rm --env name=yngsjö --env country=se  klaspihl/unlocode
 {
   "Location": "YNG",
-  "LocatioName": "Yngsjö",
+  "LocationName": "Yngsjö",
   "Country": "SE",
   "CountryName": "Sweden",
   "Coordinates": "+55.88,+14.22"

@@ -33,7 +33,7 @@ docker run --rm --env-file locode.env  unlocode:lts-alpine-3.14
 :> docker run --rm --env name=yngsjö --env country=se  unlocode:lts-alpine-3.14
 {
   "Location": "YNG",
-  "LocatioName": "Yngsjö",
+  "LocationName": "Yngsjö",
   "Country": "SE",
   "CountryName": "Sweden",
   "Coordinates": "+55.88,+14.22"

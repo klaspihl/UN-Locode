@@ -16,7 +16,7 @@ docker run --rm --env name=yngsjö --env country=se  klaspihl/unlocode
 ```json
 {
   "Location": "YNG",
-  "LocatioName": "Yngsjö",
+  "LocationName": "Yngsjö",
   "Country": "SE",
   "CountryName": "Sweden",
   "Coordinates": "+55.88,+14.22"

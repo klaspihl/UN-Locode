@@ -272,7 +272,7 @@ param (
         $CountryName = $countrycode | Where-Object CountryCode -eq $LocationResult.Country | Select-Object -ExpandProperty CountryName
         $Output = [PSCustomObject]@{
             Location = $LocationResult.Location
-            LocatioName = $LocationResult.Name
+            LocationName = $LocationResult.Name
             Country = $LocationResult.Country
             CountryName = $CountryName
             Coordinates = $Coordinates

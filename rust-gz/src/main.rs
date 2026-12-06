@@ -166,7 +166,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
             }
         };
         println!(
-            "{{\n  \"Location\": \"{}\",\n  \"LocatioName\": \"{}\",\n  \"Country\": \"{}\",\n  \"CountryName\": \"{}\",\n  \"Coordinates\": \"{}\",\n  \"OpenStreetMap\": \"{}\"\n}}",
+            "{{\n  \"Location\": \"{}\",\n  \"LocationName\": \"{}\",\n  \"Country\": \"{}\",\n  \"CountryName\": \"{}\",\n  \"Coordinates\": \"{}\",\n  \"OpenStreetMap\": \"{}\"\n}}",
             location_code, location_name, country_code, country_name, coords_str, osm_link
         );
     }
